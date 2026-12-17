@@ -60932,6 +60932,26 @@
           "seriesid": 2,
           "EventLocation": "Cleethorpes Country Park juniors"
         }
+      },
+      {
+        "id": 4065,
+        "type": "Feature",
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            170.960419,
+            -42.719698
+          ]
+        },
+        "properties": {
+          "eventname": "hokitikariver",
+          "EventLongName": "Hokitika River parkrun",
+          "EventShortName": "Hokitika River",
+          "LocalisedEventLongName": null,
+          "countrycode": 65,
+          "seriesid": 1,
+          "EventLocation": "Hokitika River"
+        }
       }
     ]
   }
